@@ -1,3 +1,5 @@
+
+
 # Google Objects
 Thin, pythonic OO wrapper around Google's "google-api-python-client" library.
 Currently supports Python 3+
@@ -35,7 +37,7 @@ print(about.photo)
 files_by_type = {
     'slides': gdrive.list_files('presentation'),
     'folders': gdrive.list_files('folder'),
-    'spreadsheets': gdrive.list_files('spreadsheets'),
+    'spreadsheets': gdrive.list_files('spreadsheet'),
 }
 
 for file in files_by_type['folders']:
